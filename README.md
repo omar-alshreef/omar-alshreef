@@ -42,4 +42,4 @@ Internships and entry-level opportunities in Security Operations (SOC).
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/omar-al-sharef-5610a0343/)
+[LinkedIn](https://www.linkedin.com/in/omar-alshreef-5610a0343/)
