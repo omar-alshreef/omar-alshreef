@@ -32,7 +32,6 @@ A team graduation project that checks whether a university certificate is genuin
 - Verifies certificates through a QR code and flags tampering
 - Keeps an audit log of the actions on each certificate
 
-**My role:** design and documentation
 
 **Project stack:** Solidity, Hardhat, Ethers.js, TypeScript, JavaScript, Node.js
 
